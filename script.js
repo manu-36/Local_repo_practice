@@ -88,3 +88,10 @@ function displayTransactions() {
 }
 
 displayTransactions();
+function clearAllTransactions() {
+    if (confirm("Delete all transactions?")) {
+        transactions = [];
+        saveData();
+        displayTransactions();
+    }
+}
