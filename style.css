@@ -67,3 +67,18 @@ li {
 .expense {
     border-left: 5px solid red;
 }
+
+.dark-mode {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode .container {
+    background: #334155;
+    color: white;
+}
+
+.dark-mode li {
+    background: #475569;
+    color: white;
+}
