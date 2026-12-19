@@ -88,13 +88,10 @@ function displayTransactions() {
 }
 
 displayTransactions();
-function toggleDarkMode() {
-    document.body.classList.toggle("dark-mode");
-
-    const button = document.getElementById("themeBtn");
-
-    button.textContent =
-        document.body.classList.contains("dark-mode")
-        ? "Light Mode"
-        : "Dark Mode";
+function clearAllTransactions() {
+    if (confirm("Delete all transactions?")) {
+        transactions = [];
+        saveData();
+        displayTransactions();
+    }
 }
